@@ -1,0 +1,23 @@
+{
+  "name": "typescriptsecondpart",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "dev" :"npx tsc && node dist/sumary.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wdelgado81/practicaTypeScript.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/wdelgado81/practicaTypeScript/issues"
+  },
+  "homepage": "https://github.com/wdelgado81/practicaTypeScript#readme",
+  "description": "",
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}

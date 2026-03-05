@@ -1,0 +1,8 @@
+npm init -y    --create json file
+npm i -D typescript -- install module
+npx tsc --init -- create tsconfig.json
+npx tsc --compile tsc
+node .\dist\  -- execute file.js
+"scripts": {
+    "dev" :"npx tsc && node dist/sumary.js"
+  }, --change and execute npm run dev
